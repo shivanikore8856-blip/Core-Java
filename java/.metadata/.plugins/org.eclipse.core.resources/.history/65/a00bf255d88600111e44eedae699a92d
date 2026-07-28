@@ -1,0 +1,32 @@
+package java_pratice;
+
+public class student {
+	public static void main(String args[]) {
+		
+		Employe student = new Employe();
+		
+		student.study();
+		
+		
+		
+	}
+	
+	}
+		
+		
+		
+		class Employe {
+			
+			String name;
+			int age;
+			double marks;
+			int roll_no;
+			
+			
+			
+			public void study()
+			{
+				
+				System.out.println("i am studing......");
+			}
+		}

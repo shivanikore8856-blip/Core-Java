@@ -1,0 +1,63 @@
+package java_pratice;
+
+public class Third {
+	public static void main(String args[]) {
+		
+		Student Third = new Student();
+		
+		int StudentAge=21;
+		int StudentId=101;
+		String StudentName="shivani";
+		int StudentStandard=15;
+		
+		
+		System.out.println(Third.StudentAge);
+		System.out.println(Third.StudentId);
+		System.out.println(Third.StudentName);
+		System.out.println(Third.StudentStandard);
+		
+		
+		
+		
+		Student Fourth = new Student();
+		 
+		int StudentRollno=45;
+		String StudentCategory="obc";
+		String StudentSurname="kore";
+		String studentBatch="a";
+		
+		System.out.println(Fourth.StudentRollno);
+		System.out.println(Fourth.StudentCategory);
+		System.out.println(Fourth.StudentSurname);
+		System.out.println(Fourth.StudentBatch);
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		class Student{
+			
+			int StudentAge;
+			int StudentId;
+			int StudentName;
+			int StudentStandard;
+		}
+		
+		class Student1{
+			
+			int StudentRollno;
+			int StudentCategory;
+			String studentSurname;
+			int StudentBatch;
+			
+		}
+		
+		
+	}
+
+}

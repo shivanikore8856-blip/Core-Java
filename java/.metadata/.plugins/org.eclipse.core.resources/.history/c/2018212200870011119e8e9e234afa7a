@@ -1,0 +1,38 @@
+package methods;
+
+public class fourth {
+	public static void main(String args[]) {
+		
+		employe fourth = new employe();
+		
+		fourth.Start();
+		fourth.Stop();
+		
+	}
+
+}
+
+class employe {
+	int id;
+	int age;
+	Double salary;
+	String name;
+	
+	
+	public void Start()
+	{
+		id=2;
+		age=23;
+		salary=450000.0;
+		name="rocky";
+		
+	}
+	
+	public void Stop()
+	{
+		System.out.println("id:"+id);
+		System.out.println("age:"+age);
+		System.out.println("salary:"+salary);
+		System.out.println("name:"+name);
+	}
+}

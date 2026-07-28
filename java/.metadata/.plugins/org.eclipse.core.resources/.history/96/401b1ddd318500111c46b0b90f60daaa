@@ -1,0 +1,23 @@
+package java_pratice;
+
+public class second {
+	public static void main(String args[]) {
+		
+		
+		Student first = new Student();
+		
+		first.StudentAge=21;
+		System.out.println(first.StudentAge);
+		
+		
+		
+		class Student{
+			
+			int StudentAge;
+			int StudentId;
+			int StudentName;
+			int StudentStandard;
+		}
+	}
+
+}

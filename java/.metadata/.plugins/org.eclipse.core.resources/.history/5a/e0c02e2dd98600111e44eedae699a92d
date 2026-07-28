@@ -1,0 +1,35 @@
+package java_pratice;
+
+public class five {
+	public static void main(String args[]) {
+		
+			
+			Employe Student = new Employe();
+			
+			Student.study();
+			
+			
+			
+		}
+		
+		}
+			
+			
+			
+			class Employe {
+				
+				String name;
+				int age;
+				double marks;
+				int roll_no;
+				
+				
+				
+				public void study()
+				{
+					
+					System.out.println("i am studing......");
+				}
+			}
+
+

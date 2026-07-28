@@ -1,0 +1,42 @@
+package java_pratice;
+
+public class first {
+	public static void main(String args[]) {
+		
+		Student first = new Student();
+		
+		first.StudentAge=21;
+		first.StudentId=100;
+		first.StudentName="shivani";
+		first.StudentStandard=12;
+		
+		
+		Student second = new Student();
+		
+		second.StudentAge=23;
+		second.StudentId=101;
+		second.StudentName="Shradha";
+		second.StudentStandard=13;
+		
+		
+		
+		
+		
+	}	
+		
+		
+	}
+		
+
+
+class Student
+{
+		int StudentAge;
+		int StudentId;
+		String StudentName;
+		int StudentStandard;
+}
+		
+
+		
+				

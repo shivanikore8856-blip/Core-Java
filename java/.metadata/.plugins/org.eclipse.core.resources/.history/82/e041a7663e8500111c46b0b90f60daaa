@@ -1,0 +1,34 @@
+package java_pratice;
+
+public class Fourth {
+	public static void main(String args[]) {
+		
+		Teacher fifth = new Teacher();
+		
+		fifth.TeacherName = "vidya";
+		fifth.TeacherId = 120;
+		fifth.TeacherSalary = 100000;
+		fifth.TeacherSurname = "kanole";
+		
+		System.out.println(fifth.TeacherName);
+		System.out.println(fifth.TeacherId);
+		System.out.println(fifth.TeacherSalary);
+		System.out.println(fifth.TeacherSurname);
+		
+		
+		
+		
+		
+		
+		
+		
+		class Teacher{
+			String Teachername;
+			int TeacherId;
+			int TeacherSalary;
+			String TeacherSurname;
+			
+		}
+	}
+
+}

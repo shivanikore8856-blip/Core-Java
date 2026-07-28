@@ -1,0 +1,12 @@
+package java_pratice;
+
+public class ifsatement {
+	public static void main(String args[]) {
+		int age=21;
+		
+		if(age>=18) {
+			System.out.println(age);
+		}
+	}
+
+}
